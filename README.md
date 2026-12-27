@@ -2,7 +2,7 @@
 
 **BS Computer Science** @ UPV
 
-**PIO and Publications Head** @ [UPV komsai.org](https://komsai.org)
+**PIO and Publications Head** @ [UPV Komsai.org](https://komsai.org)
 
 ---
 
